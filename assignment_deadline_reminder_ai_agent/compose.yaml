@@ -1,0 +1,23 @@
+services:
+  web:
+    build: .
+    container_name: assignment-reminder-web
+    command: streamlit run app.py --server.address=0.0.0.0 --server.port=8501
+    ports:
+      - "8501:8501"
+    env_file: .env
+    volumes:
+      - assignment_data:/app/data
+    restart: unless-stopped
+
+  telegram-bot:
+    build: .
+    container_name: assignment-reminder-telegram
+    command: python bot.py
+    env_file: .env
+    volumes:
+      - assignment_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  assignment_data:

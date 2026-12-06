@@ -1,0 +1,22 @@
+ASSIGNMENT DEADLINE REMINDER AI AGENT
+=====================================
+
+1. Extract this ZIP.
+2. Open the extracted folder in VS Code.
+3. Open a terminal in that folder.
+4. Run:
+   python -m venv .venv
+   .venv\Scripts\Activate.ps1
+   pip install -r requirements.txt
+5. Copy .env.example to .env.
+6. Create a Telegram bot using @BotFather and paste its token into .env.
+7. Optional: add a Gemini API key to .env.
+8. Terminal 1: python bot.py
+9. Telegram: send /start, then /myid.
+10. Terminal 2: streamlit run app.py
+11. Open http://localhost:8501.
+12. Paste your Telegram Chat ID in the sidebar and save it.
+13. Add your assignments.
+
+Keep bot.py running for automatic Telegram reminders.
+Read README.md for full instructions and Docker steps.
