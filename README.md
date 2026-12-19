@@ -1,2 +1,3 @@
-# assignment-deadline-reminder-ai-agent
-AI-powered assignment deadline reminder system
+# Assignment Deadline Reminder A1 Agent
+Student: Sarmad Ali (INFT231102040)
+Course: Virtual Systems & Services (INFT-4223) I Task 4
